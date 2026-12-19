@@ -1,0 +1,1568 @@
+{
+  "name": "World 3D Diorama Atlas",
+  "author": "@Raymondbuilt",
+  "license": "MIT",
+  "count": 195,
+  "countries": [
+    {
+      "iso3": "AFG",
+      "name": "Afghanistan",
+      "continent": "Asia",
+      "file": "AFG.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "ALB",
+      "name": "Albania",
+      "continent": "Europe",
+      "file": "ALB.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "DZA",
+      "name": "Algeria",
+      "continent": "Africa",
+      "file": "DZA.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "AND",
+      "name": "Andorra",
+      "continent": "Europe",
+      "file": "AND.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "AGO",
+      "name": "Angola",
+      "continent": "Africa",
+      "file": "AGO.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "ATG",
+      "name": "Antigua and Barbuda",
+      "continent": "North America",
+      "file": "ATG.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "ARG",
+      "name": "Argentina",
+      "continent": "South America",
+      "file": "ARG.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "ARM",
+      "name": "Armenia",
+      "continent": "Asia",
+      "file": "ARM.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "AUS",
+      "name": "Australia",
+      "continent": "Oceania",
+      "file": "AUS.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "AUT",
+      "name": "Austria",
+      "continent": "Europe",
+      "file": "AUT.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "AZE",
+      "name": "Azerbaijan",
+      "continent": "Asia",
+      "file": "AZE.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "BHS",
+      "name": "Bahamas",
+      "continent": "North America",
+      "file": "BHS.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "BHR",
+      "name": "Bahrain",
+      "continent": "Asia",
+      "file": "BHR.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "BGD",
+      "name": "Bangladesh",
+      "continent": "Asia",
+      "file": "BGD.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "BRB",
+      "name": "Barbados",
+      "continent": "North America",
+      "file": "BRB.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "BLR",
+      "name": "Belarus",
+      "continent": "Europe",
+      "file": "BLR.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "BEL",
+      "name": "Belgium",
+      "continent": "Europe",
+      "file": "BEL.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "BLZ",
+      "name": "Belize",
+      "continent": "North America",
+      "file": "BLZ.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "BEN",
+      "name": "Benin",
+      "continent": "Africa",
+      "file": "BEN.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "BTN",
+      "name": "Bhutan",
+      "continent": "Asia",
+      "file": "BTN.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "BOL",
+      "name": "Bolivia",
+      "continent": "South America",
+      "file": "BOL.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "BIH",
+      "name": "Bosnia and Herzegovina",
+      "continent": "Europe",
+      "file": "BIH.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "BWA",
+      "name": "Botswana",
+      "continent": "Africa",
+      "file": "BWA.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "BRA",
+      "name": "Brazil",
+      "continent": "South America",
+      "file": "BRA.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "BRN",
+      "name": "Brunei",
+      "continent": "Asia",
+      "file": "BRN.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "BGR",
+      "name": "Bulgaria",
+      "continent": "Europe",
+      "file": "BGR.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "BFA",
+      "name": "Burkina Faso",
+      "continent": "Africa",
+      "file": "BFA.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "BDI",
+      "name": "Burundi",
+      "continent": "Africa",
+      "file": "BDI.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "CPV",
+      "name": "Cabo Verde",
+      "continent": "Africa",
+      "file": "CPV.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "KHM",
+      "name": "Cambodia",
+      "continent": "Asia",
+      "file": "KHM.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "CMR",
+      "name": "Cameroon",
+      "continent": "Africa",
+      "file": "CMR.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "CAN",
+      "name": "Canada",
+      "continent": "North America",
+      "file": "CAN.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "CAF",
+      "name": "Central African Republic",
+      "continent": "Africa",
+      "file": "CAF.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "TCD",
+      "name": "Chad",
+      "continent": "Africa",
+      "file": "TCD.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "CHL",
+      "name": "Chile",
+      "continent": "South America",
+      "file": "CHL.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "CHN",
+      "name": "China",
+      "continent": "Asia",
+      "file": "CHN.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "COL",
+      "name": "Colombia",
+      "continent": "South America",
+      "file": "COL.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "COM",
+      "name": "Comoros",
+      "continent": "Africa",
+      "file": "COM.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "COG",
+      "name": "Congo",
+      "continent": "Africa",
+      "file": "COG.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "CRI",
+      "name": "Costa Rica",
+      "continent": "North America",
+      "file": "CRI.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "HRV",
+      "name": "Croatia",
+      "continent": "Europe",
+      "file": "HRV.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "CUB",
+      "name": "Cuba",
+      "continent": "North America",
+      "file": "CUB.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "CYP",
+      "name": "Cyprus",
+      "continent": "Asia",
+      "file": "CYP.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "CZE",
+      "name": "Czechia",
+      "continent": "Europe",
+      "file": "CZE.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "CIV",
+      "name": "Côte d'Ivoire",
+      "continent": "Africa",
+      "file": "CIV.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "COD",
+      "name": "DR Congo",
+      "continent": "Africa",
+      "file": "COD.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "DNK",
+      "name": "Denmark",
+      "continent": "Europe",
+      "file": "DNK.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "DJI",
+      "name": "Djibouti",
+      "continent": "Africa",
+      "file": "DJI.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "DMA",
+      "name": "Dominica",
+      "continent": "North America",
+      "file": "DMA.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "DOM",
+      "name": "Dominican Republic",
+      "continent": "North America",
+      "file": "DOM.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "ECU",
+      "name": "Ecuador",
+      "continent": "South America",
+      "file": "ECU.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "EGY",
+      "name": "Egypt",
+      "continent": "Africa",
+      "file": "EGY.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "SLV",
+      "name": "El Salvador",
+      "continent": "North America",
+      "file": "SLV.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "GNQ",
+      "name": "Equatorial Guinea",
+      "continent": "Africa",
+      "file": "GNQ.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "ERI",
+      "name": "Eritrea",
+      "continent": "Africa",
+      "file": "ERI.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "EST",
+      "name": "Estonia",
+      "continent": "Europe",
+      "file": "EST.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "SWZ",
+      "name": "Eswatini",
+      "continent": "Africa",
+      "file": "SWZ.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "ETH",
+      "name": "Ethiopia",
+      "continent": "Africa",
+      "file": "ETH.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "FJI",
+      "name": "Fiji",
+      "continent": "Oceania",
+      "file": "FJI.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "FIN",
+      "name": "Finland",
+      "continent": "Europe",
+      "file": "FIN.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "FRA",
+      "name": "France",
+      "continent": "Europe",
+      "file": "FRA.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "GAB",
+      "name": "Gabon",
+      "continent": "Africa",
+      "file": "GAB.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "GMB",
+      "name": "Gambia",
+      "continent": "Africa",
+      "file": "GMB.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "GEO",
+      "name": "Georgia",
+      "continent": "Asia",
+      "file": "GEO.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "DEU",
+      "name": "Germany",
+      "continent": "Europe",
+      "file": "DEU.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "GHA",
+      "name": "Ghana",
+      "continent": "Africa",
+      "file": "GHA.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "GRC",
+      "name": "Greece",
+      "continent": "Europe",
+      "file": "GRC.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "GRD",
+      "name": "Grenada",
+      "continent": "North America",
+      "file": "GRD.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "GTM",
+      "name": "Guatemala",
+      "continent": "North America",
+      "file": "GTM.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "GIN",
+      "name": "Guinea",
+      "continent": "Africa",
+      "file": "GIN.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "GNB",
+      "name": "Guinea-Bissau",
+      "continent": "Africa",
+      "file": "GNB.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "GUY",
+      "name": "Guyana",
+      "continent": "South America",
+      "file": "GUY.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "HTI",
+      "name": "Haiti",
+      "continent": "North America",
+      "file": "HTI.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "HND",
+      "name": "Honduras",
+      "continent": "North America",
+      "file": "HND.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "HUN",
+      "name": "Hungary",
+      "continent": "Europe",
+      "file": "HUN.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "ISL",
+      "name": "Iceland",
+      "continent": "Europe",
+      "file": "ISL.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "IND",
+      "name": "India",
+      "continent": "Asia",
+      "file": "IND.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "IDN",
+      "name": "Indonesia",
+      "continent": "Asia",
+      "file": "IDN.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "IRN",
+      "name": "Iran",
+      "continent": "Asia",
+      "file": "IRN.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "IRQ",
+      "name": "Iraq",
+      "continent": "Asia",
+      "file": "IRQ.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "IRL",
+      "name": "Ireland",
+      "continent": "Europe",
+      "file": "IRL.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "ISR",
+      "name": "Israel",
+      "continent": "Asia",
+      "file": "ISR.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "ITA",
+      "name": "Italy",
+      "continent": "Europe",
+      "file": "ITA.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "JAM",
+      "name": "Jamaica",
+      "continent": "North America",
+      "file": "JAM.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "JPN",
+      "name": "Japan",
+      "continent": "Asia",
+      "file": "JPN.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "JOR",
+      "name": "Jordan",
+      "continent": "Asia",
+      "file": "JOR.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "KAZ",
+      "name": "Kazakhstan",
+      "continent": "Asia",
+      "file": "KAZ.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "KEN",
+      "name": "Kenya",
+      "continent": "Africa",
+      "file": "KEN.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "KIR",
+      "name": "Kiribati",
+      "continent": "Oceania",
+      "file": "KIR.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "KWT",
+      "name": "Kuwait",
+      "continent": "Asia",
+      "file": "KWT.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "KGZ",
+      "name": "Kyrgyzstan",
+      "continent": "Asia",
+      "file": "KGZ.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "LAO",
+      "name": "Laos",
+      "continent": "Asia",
+      "file": "LAO.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "LVA",
+      "name": "Latvia",
+      "continent": "Europe",
+      "file": "LVA.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "LBN",
+      "name": "Lebanon",
+      "continent": "Asia",
+      "file": "LBN.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "LSO",
+      "name": "Lesotho",
+      "continent": "Africa",
+      "file": "LSO.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "LBR",
+      "name": "Liberia",
+      "continent": "Africa",
+      "file": "LBR.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "LBY",
+      "name": "Libya",
+      "continent": "Africa",
+      "file": "LBY.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "LIE",
+      "name": "Liechtenstein",
+      "continent": "Europe",
+      "file": "LIE.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "LTU",
+      "name": "Lithuania",
+      "continent": "Europe",
+      "file": "LTU.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "LUX",
+      "name": "Luxembourg",
+      "continent": "Europe",
+      "file": "LUX.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "MDG",
+      "name": "Madagascar",
+      "continent": "Africa",
+      "file": "MDG.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "MWI",
+      "name": "Malawi",
+      "continent": "Africa",
+      "file": "MWI.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "MYS",
+      "name": "Malaysia",
+      "continent": "Asia",
+      "file": "MYS.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "MDV",
+      "name": "Maldives",
+      "continent": "Asia",
+      "file": "MDV.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "MLI",
+      "name": "Mali",
+      "continent": "Africa",
+      "file": "MLI.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "MLT",
+      "name": "Malta",
+      "continent": "Europe",
+      "file": "MLT.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "MHL",
+      "name": "Marshall Islands",
+      "continent": "Oceania",
+      "file": "MHL.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "MRT",
+      "name": "Mauritania",
+      "continent": "Africa",
+      "file": "MRT.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "MUS",
+      "name": "Mauritius",
+      "continent": "Africa",
+      "file": "MUS.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "MEX",
+      "name": "Mexico",
+      "continent": "North America",
+      "file": "MEX.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "FSM",
+      "name": "Micronesia",
+      "continent": "Oceania",
+      "file": "FSM.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "MDA",
+      "name": "Moldova",
+      "continent": "Europe",
+      "file": "MDA.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "MCO",
+      "name": "Monaco",
+      "continent": "Europe",
+      "file": "MCO.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "MNG",
+      "name": "Mongolia",
+      "continent": "Asia",
+      "file": "MNG.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "MNE",
+      "name": "Montenegro",
+      "continent": "Europe",
+      "file": "MNE.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "MAR",
+      "name": "Morocco",
+      "continent": "Africa",
+      "file": "MAR.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "MOZ",
+      "name": "Mozambique",
+      "continent": "Africa",
+      "file": "MOZ.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "MMR",
+      "name": "Myanmar",
+      "continent": "Asia",
+      "file": "MMR.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "NAM",
+      "name": "Namibia",
+      "continent": "Africa",
+      "file": "NAM.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "NRU",
+      "name": "Nauru",
+      "continent": "Oceania",
+      "file": "NRU.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "NPL",
+      "name": "Nepal",
+      "continent": "Asia",
+      "file": "NPL.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "NLD",
+      "name": "Netherlands",
+      "continent": "Europe",
+      "file": "NLD.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "NZL",
+      "name": "New Zealand",
+      "continent": "Oceania",
+      "file": "NZL.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "NIC",
+      "name": "Nicaragua",
+      "continent": "North America",
+      "file": "NIC.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "NER",
+      "name": "Niger",
+      "continent": "Africa",
+      "file": "NER.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "NGA",
+      "name": "Nigeria",
+      "continent": "Africa",
+      "file": "NGA.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "PRK",
+      "name": "North Korea",
+      "continent": "Asia",
+      "file": "PRK.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "MKD",
+      "name": "North Macedonia",
+      "continent": "Europe",
+      "file": "MKD.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "NOR",
+      "name": "Norway",
+      "continent": "Europe",
+      "file": "NOR.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "OMN",
+      "name": "Oman",
+      "continent": "Asia",
+      "file": "OMN.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "PAK",
+      "name": "Pakistan",
+      "continent": "Asia",
+      "file": "PAK.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "PLW",
+      "name": "Palau",
+      "continent": "Oceania",
+      "file": "PLW.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "PSE",
+      "name": "Palestine",
+      "continent": "Asia",
+      "file": "PSE.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "PAN",
+      "name": "Panama",
+      "continent": "North America",
+      "file": "PAN.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "PNG",
+      "name": "Papua New Guinea",
+      "continent": "Oceania",
+      "file": "PNG.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "PRY",
+      "name": "Paraguay",
+      "continent": "South America",
+      "file": "PRY.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "PER",
+      "name": "Peru",
+      "continent": "South America",
+      "file": "PER.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "PHL",
+      "name": "Philippines",
+      "continent": "Asia",
+      "file": "PHL.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "POL",
+      "name": "Poland",
+      "continent": "Europe",
+      "file": "POL.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "PRT",
+      "name": "Portugal",
+      "continent": "Europe",
+      "file": "PRT.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "QAT",
+      "name": "Qatar",
+      "continent": "Asia",
+      "file": "QAT.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "ROU",
+      "name": "Romania",
+      "continent": "Europe",
+      "file": "ROU.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "RUS",
+      "name": "Russia",
+      "continent": "Europe",
+      "file": "RUS.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "RWA",
+      "name": "Rwanda",
+      "continent": "Africa",
+      "file": "RWA.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "KNA",
+      "name": "Saint Kitts and Nevis",
+      "continent": "North America",
+      "file": "KNA.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "LCA",
+      "name": "Saint Lucia",
+      "continent": "North America",
+      "file": "LCA.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "VCT",
+      "name": "Saint Vincent and the Grenadines",
+      "continent": "North America",
+      "file": "VCT.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "WSM",
+      "name": "Samoa",
+      "continent": "Oceania",
+      "file": "WSM.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "SMR",
+      "name": "San Marino",
+      "continent": "Europe",
+      "file": "SMR.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "STP",
+      "name": "Sao Tome and Principe",
+      "continent": "Africa",
+      "file": "STP.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "SAU",
+      "name": "Saudi Arabia",
+      "continent": "Asia",
+      "file": "SAU.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "SEN",
+      "name": "Senegal",
+      "continent": "Africa",
+      "file": "SEN.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "SRB",
+      "name": "Serbia",
+      "continent": "Europe",
+      "file": "SRB.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "SYC",
+      "name": "Seychelles",
+      "continent": "Africa",
+      "file": "SYC.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "SLE",
+      "name": "Sierra Leone",
+      "continent": "Africa",
+      "file": "SLE.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "SGP",
+      "name": "Singapore",
+      "continent": "Asia",
+      "file": "SGP.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "SVK",
+      "name": "Slovakia",
+      "continent": "Europe",
+      "file": "SVK.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "SVN",
+      "name": "Slovenia",
+      "continent": "Europe",
+      "file": "SVN.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "SLB",
+      "name": "Solomon Islands",
+      "continent": "Oceania",
+      "file": "SLB.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "SOM",
+      "name": "Somalia",
+      "continent": "Africa",
+      "file": "SOM.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "ZAF",
+      "name": "South Africa",
+      "continent": "Africa",
+      "file": "ZAF.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "KOR",
+      "name": "South Korea",
+      "continent": "Asia",
+      "file": "KOR.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "SSD",
+      "name": "South Sudan",
+      "continent": "Africa",
+      "file": "SSD.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "ESP",
+      "name": "Spain",
+      "continent": "Europe",
+      "file": "ESP.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "LKA",
+      "name": "Sri Lanka",
+      "continent": "Asia",
+      "file": "LKA.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "SDN",
+      "name": "Sudan",
+      "continent": "Africa",
+      "file": "SDN.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "SUR",
+      "name": "Suriname",
+      "continent": "South America",
+      "file": "SUR.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "SWE",
+      "name": "Sweden",
+      "continent": "Europe",
+      "file": "SWE.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "CHE",
+      "name": "Switzerland",
+      "continent": "Europe",
+      "file": "CHE.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "SYR",
+      "name": "Syria",
+      "continent": "Asia",
+      "file": "SYR.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "TJK",
+      "name": "Tajikistan",
+      "continent": "Asia",
+      "file": "TJK.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "TZA",
+      "name": "Tanzania",
+      "continent": "Africa",
+      "file": "TZA.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "THA",
+      "name": "Thailand",
+      "continent": "Asia",
+      "file": "THA.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "TLS",
+      "name": "Timor-Leste",
+      "continent": "Asia",
+      "file": "TLS.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "TGO",
+      "name": "Togo",
+      "continent": "Africa",
+      "file": "TGO.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "TON",
+      "name": "Tonga",
+      "continent": "Oceania",
+      "file": "TON.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "TTO",
+      "name": "Trinidad and Tobago",
+      "continent": "North America",
+      "file": "TTO.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "TUN",
+      "name": "Tunisia",
+      "continent": "Africa",
+      "file": "TUN.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "TKM",
+      "name": "Turkmenistan",
+      "continent": "Asia",
+      "file": "TKM.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "TUV",
+      "name": "Tuvalu",
+      "continent": "Oceania",
+      "file": "TUV.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "TUR",
+      "name": "Türkiye",
+      "continent": "Asia",
+      "file": "TUR.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "UGA",
+      "name": "Uganda",
+      "continent": "Africa",
+      "file": "UGA.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "UKR",
+      "name": "Ukraine",
+      "continent": "Europe",
+      "file": "UKR.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "ARE",
+      "name": "United Arab Emirates",
+      "continent": "Asia",
+      "file": "ARE.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "GBR",
+      "name": "United Kingdom",
+      "continent": "Europe",
+      "file": "GBR.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "USA",
+      "name": "United States",
+      "continent": "North America",
+      "file": "USA.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "URY",
+      "name": "Uruguay",
+      "continent": "South America",
+      "file": "URY.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "UZB",
+      "name": "Uzbekistan",
+      "continent": "Asia",
+      "file": "UZB.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "VUT",
+      "name": "Vanuatu",
+      "continent": "Oceania",
+      "file": "VUT.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "VAT",
+      "name": "Vatican City",
+      "continent": "Europe",
+      "file": "VAT.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "VEN",
+      "name": "Venezuela",
+      "continent": "South America",
+      "file": "VEN.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "VNM",
+      "name": "Vietnam",
+      "continent": "Asia",
+      "file": "VNM.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "YEM",
+      "name": "Yemen",
+      "continent": "Asia",
+      "file": "YEM.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "ZMB",
+      "name": "Zambia",
+      "continent": "Africa",
+      "file": "ZMB.webp",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "iso3": "ZWE",
+      "name": "Zimbabwe",
+      "continent": "Africa",
+      "file": "ZWE.webp",
+      "width": 1024,
+      "height": 576
+    }
+  ]
+}

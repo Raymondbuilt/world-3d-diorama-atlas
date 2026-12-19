@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World 3D Diorama Atlas — 195 Open-Source Country Maps</title>
+  <meta name="description" content="Open-source collection of 195 stylized 3D country diorama maps in clean 1024px WebP format by @Raymondbuilt." />
+  <style>
+    :root {
+      --bg: #09090b;
+      --bg-elevated: rgba(9, 9, 11, 0.82);
+      --surface: #121215;
+      --surface-hover: #1a1a1f;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-hover: rgba(255, 255, 255, 0.22);
+      --ink: #fafafa;
+      --ink-secondary: #a1a1aa;
+      --ink-muted: #71717a;
+      --accent: #fafafa;
+      --accent-ink: #09090b;
+      --pill-active-bg: #fafafa;
+      --pill-active-ink: #09090b;
+      --kbd-bg: rgba(255, 255, 255, 0.06);
+      --shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+      --sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    }
+
+    [data-theme="light"] {
+      --bg: #fafafa;
+      --bg-elevated: rgba(250, 250, 250, 0.84);
+      --surface: #ffffff;
+      --surface-hover: #f4f4f5;
+      --border: rgba(0, 0, 0, 0.08);
+      --border-hover: rgba(0, 0, 0, 0.22);
+      --ink: #09090b;
+      --ink-secondary: #52525b;
+      --ink-muted: #71717a;
+      --accent: #09090b;
+      --accent-ink: #fafafa;
+      --pill-active-bg: #09090b;
+      --pill-active-ink: #fafafa;
+      --kbd-bg: rgba(0, 0, 0, 0.05);
+      --shadow: 0 24px 64px rgba(0, 0, 0, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      line-height: 1.5;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    /* Top Navigation */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      height: 56px;
+      background: var(--bg-elevated);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1440px;
+      height: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #2ec4b6;
+      box-shadow: 0 0 12px rgba(46, 196, 182, 0.7);
+    }
+
+    .brand-count {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      padding: 2px 7px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .nav-link {
+      height: 32px;
+      padding: 0 10px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid transparent;
+      background: transparent;
+      cursor: pointer;
+      transition: color 0.15s, background 0.15s, border-color 0.15s;
+    }
+
+    .nav-link:hover {
+      color: var(--ink);
+      background: var(--surface-hover);
+    }
+
+    .nav-link.star {
+      border-color: var(--border);
+      color: var(--ink);
+    }
+
+    .nav-link.star:hover {
+      border-color: var(--border-hover);
+    }
+
+    .icon-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--ink-secondary);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: color 0.15s, background 0.15s, border-color 0.15s;
+    }
+
+    .icon-btn:hover {
+      color: var(--ink);
+      background: var(--surface-hover);
+      border-color: var(--border-hover);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+    }
+
+    /* Editorial Hero */
+    .hero {
+      padding: 44px 0 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px 32px;
+    }
+
+    .hero-copy {
+      max-width: 640px;
+    }
+
+    .hero h1 {
+      font-size: clamp(28px, 3.6vw, 40px);
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      line-height: 1.12;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 15px;
+      color: var(--ink-secondary);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .hero-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Minimal Sticky Toolbar */
+    .toolbar {
+      position: sticky;
+      top: 56px;
+      z-index: 30;
+      background: var(--bg-elevated);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      padding: 14px 0;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .toolbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1 1 320px;
+      max-width: 480px;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 15px;
+      height: 15px;
+      color: var(--ink-muted);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 38px;
+      padding: 0 56px 0 36px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .search-input::placeholder {
+      color: var(--ink-muted);
+    }
+
+    .search-input:focus {
+      border-color: var(--border-hover);
+    }
+
+    .search-right {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .kbd {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      background: var(--kbd-bg);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 1px 6px;
+      pointer-events: none;
+    }
+
+    .search-clear {
+      display: none;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-size: 16px;
+      line-height: 1;
+      padding: 4px 6px;
+      cursor: pointer;
+    }
+
+    .search-clear.visible {
+      display: block;
+    }
+
+    .search-clear.visible + .kbd {
+      display: none;
+    }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      height: 38px;
+      padding: 0 13px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s, border-color 0.15s, opacity 0.15s;
+    }
+
+    .btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-hover);
+    }
+
+    .btn.primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    .btn.primary:hover {
+      opacity: 0.88;
+      background: var(--accent);
+    }
+
+    .density-toggle {
+      display: inline-flex;
+      padding: 2px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      height: 38px;
+      align-items: center;
+    }
+
+    .density-btn {
+      width: 32px;
+      height: 32px;
+      border: none;
+      border-radius: 7px;
+      background: transparent;
+      color: var(--ink-muted);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .density-btn.active {
+      background: var(--surface-hover);
+      color: var(--ink);
+    }
+
+    /* Filter Tabs */
+    .filters {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-bottom: 2px;
+    }
+
+    .filters::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab {
+      height: 30px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.15s, background 0.15s;
+    }
+
+    .tab:hover {
+      color: var(--ink);
+      background: var(--surface-hover);
+    }
+
+    .tab.active {
+      background: var(--pill-active-bg);
+      color: var(--pill-active-ink);
+      font-weight: 600;
+    }
+
+    .counter {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    .counter strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Borderless Gallery Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 24px 20px;
+    }
+
+    .grid.compact {
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 18px 14px;
+    }
+
+    .card {
+      cursor: pointer;
+      outline: none;
+    }
+
+    .card:focus-visible .thumb {
+      box-shadow: 0 0 0 2px var(--ink);
+    }
+
+    .thumb {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      transition: border-color 0.2s ease, transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .card:hover .thumb {
+      border-color: var(--border-hover);
+      transform: translateY(-2px);
+    }
+
+    .thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .card:hover .thumb img {
+      transform: scale(1.035);
+    }
+
+    .card-meta {
+      padding: 10px 2px 2px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .card-name {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .card-iso {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+      flex-shrink: 0;
+    }
+
+    .empty {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 80px 20px;
+      border: 1px dashed var(--border);
+      border-radius: 14px;
+      color: var(--ink-muted);
+      font-size: 14px;
+    }
+
+    /* Minimal Lightbox Modal */
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(0, 0, 0, 0.84);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .modal.open {
+      display: flex;
+    }
+
+    .modal-panel {
+      position: relative;
+      width: 100%;
+      max-width: 1120px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .modal-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #050507;
+    }
+
+    .modal-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .modal-ctrl {
+      position: absolute;
+      width: 38px;
+      height: 38px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(9, 9, 11, 0.72);
+      backdrop-filter: blur(8px);
+      color: #fafafa;
+      font-size: 18px;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .modal-ctrl:hover {
+      background: rgba(24, 24, 27, 0.95);
+      border-color: rgba(255, 255, 255, 0.35);
+    }
+
+    .modal-close { top: 14px; right: 14px; }
+    .modal-prev { left: 14px; top: 50%; transform: translateY(-50%); }
+    .modal-next { right: 14px; top: 50%; transform: translateY(-50%); }
+
+    .modal-bar {
+      padding: 16px 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .modal-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .modal-info h2 {
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    .modal-sub {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .modal-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    footer a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--ink);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translate(-50%, 20px);
+      z-index: 200;
+      padding: 9px 16px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: var(--bg);
+      font-size: 13px;
+      font-weight: 500;
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .toast.show {
+      transform: translate(-50%, 0);
+      opacity: 1;
+    }
+
+    @media (max-width: 640px) {
+      .topbar-inner, .container { padding-left: 16px; padding-right: 16px; }
+      .nav-link.hide-sm { display: none; }
+      .hero { padding: 28px 0 18px; }
+      .grid { grid-template-columns: repeat(2, 1fr); gap: 16px 12px; }
+      .grid.compact { grid-template-columns: repeat(2, 1fr); gap: 14px 10px; }
+      .density-toggle, .kbd { display: none; }
+      .modal { padding: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>World 3D Atlas</span>
+        <span class="brand-count">195</span>
+      </a>
+      <nav class="nav-links" aria-label="Repository links">
+        <a class="nav-link hide-sm" href="data/countries3d_manifest.json" target="_blank" rel="noopener">JSON</a>
+        <a class="nav-link hide-sm" href="LICENSE" target="_blank" rel="noopener">MIT</a>
+        <a class="nav-link hide-sm" href="https://x.com/Raymondbuilt" target="_blank" rel="noopener">@Raymondbuilt</a>
+        <a class="nav-link star" href="https://github.com/Raymondbuilt/world-3d-diorama-atlas" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.98 10.98 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <button id="themeBtn" class="icon-btn" type="button" aria-label="Toggle theme" title="Toggle Light / Dark">
+          <svg id="themeIcon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>World 3D Diorama Atlas</h1>
+        <p>Open-source archive of 195 stylized 3D country diorama maps. Clean 1024px WebP assets, standardized by ISO 3166-1 alpha-3.</p>
+      </div>
+      <div class="hero-meta">
+        <span>MIT License</span>
+        <span>1024px WebP</span>
+        <span>Watermark-Free</span>
+      </div>
+    </section>
+
+    <section class="toolbar" aria-label="Search and filter">
+      <div class="toolbar-row">
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input id="searchInput" class="search-input" type="search" placeholder="Search country or ISO3 (Japan, VNM, USA)..." autocomplete="off" />
+          <div class="search-right">
+            <button id="clearBtn" class="search-clear" type="button" aria-label="Clear search">&times;</button>
+            <span class="kbd">/</span>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="randomBtn" class="btn" type="button" title="Random nation (Press R)">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="20" x2="21" y2="3"></line><polyline points="21 16 21 21 16 21"></polyline><line x1="15" y1="15" x2="21" y2="21"></line><line x1="4" y1="4" x2="9" y2="9"></line></svg>
+            <span>Random</span>
+          </button>
+
+          <div class="density-toggle" role="group" aria-label="Grid density">
+            <button id="gridNormalBtn" class="density-btn active" type="button" title="Comfortable grid" aria-label="Comfortable grid">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>
+            </button>
+            <button id="gridCompactBtn" class="density-btn" type="button" title="Compact grid" aria-label="Compact grid">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="4" height="4" rx="0.5"></rect><rect x="10" y="3" width="4" height="4" rx="0.5"></rect><rect x="17" y="3" width="4" height="4" rx="0.5"></rect><rect x="3" y="10" width="4" height="4" rx="0.5"></rect><rect x="10" y="10" width="4" height="4" rx="0.5"></rect><rect x="17" y="10" width="4" height="4" rx="0.5"></rect><rect x="3" y="17" width="4" height="4" rx="0.5"></rect><rect x="10" y="17" width="4" height="4" rx="0.5"></rect><rect x="17" y="17" width="4" height="4" rx="0.5"></rect></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="toolbar-row">
+        <div id="filterTabs" class="filters" role="tablist" aria-label="Filter by continent"></div>
+        <div id="counter" class="counter"><strong>0</strong> / 195</div>
+      </div>
+    </section>
+
+    <main id="grid" class="grid" aria-live="polite"></main>
+
+    <footer>
+      <div>Open-sourced under <a href="LICENSE" target="_blank" rel="noopener">MIT License</a> · <a href="data/countries3d_manifest.json" target="_blank" rel="noopener">countries3d_manifest.json</a></div>
+      <div>Built by <a href="https://x.com/Raymondbuilt" target="_blank" rel="noopener">@Raymondbuilt</a></div>
+    </footer>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <div class="modal-stage">
+        <img id="modalImg" src="" alt="" />
+        <button id="modalClose" class="modal-ctrl modal-close" type="button" aria-label="Close">&times;</button>
+        <button id="modalPrev" class="modal-ctrl modal-prev" type="button" aria-label="Previous">&#8249;</button>
+        <button id="modalNext" class="modal-ctrl modal-next" type="button" aria-label="Next">&#8250;</button>
+      </div>
+      <div class="modal-bar">
+        <div class="modal-info">
+          <h2 id="modalTitle">Country</h2>
+          <span id="modalSub" class="modal-sub">ISO3 · Continent · 1024×576</span>
+        </div>
+        <div class="modal-actions">
+          <button id="copyBtn" class="btn" type="button">Copy URL</button>
+          <a id="downloadBtn" class="btn primary" href="#" download>Download WebP</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      "use strict";
+
+      const COUNTRY_META = {
+        AFG: ["Afghanistan", "Asia"], ALB: ["Albania", "Europe"], DZA: ["Algeria", "Africa"],
+        AND: ["Andorra", "Europe"], AGO: ["Angola", "Africa"], ATG: ["Antigua and Barbuda", "North America"],
+        ARG: ["Argentina", "South America"], ARM: ["Armenia", "Asia"], AUS: ["Australia", "Oceania"],
+        AUT: ["Austria", "Europe"], AZE: ["Azerbaijan", "Asia"], BHS: ["Bahamas", "North America"],
+        BHR: ["Bahrain", "Asia"], BGD: ["Bangladesh", "Asia"], BRB: ["Barbados", "North America"],
+        BLR: ["Belarus", "Europe"], BEL: ["Belgium", "Europe"], BLZ: ["Belize", "North America"],
+        BEN: ["Benin", "Africa"], BTN: ["Bhutan", "Asia"], BOL: ["Bolivia", "South America"],
+        BIH: ["Bosnia and Herzegovina", "Europe"], BWA: ["Botswana", "Africa"], BRA: ["Brazil", "South America"],
+        BRN: ["Brunei", "Asia"], BGR: ["Bulgaria", "Europe"], BFA: ["Burkina Faso", "Africa"],
+        BDI: ["Burundi", "Africa"], CPV: ["Cabo Verde", "Africa"], KHM: ["Cambodia", "Asia"],
+        CMR: ["Cameroon", "Africa"], CAN: ["Canada", "North America"], CAF: ["Central African Republic", "Africa"],
+        TCD: ["Chad", "Africa"], CHL: ["Chile", "South America"], CHN: ["China", "Asia"],
+        COL: ["Colombia", "South America"], COM: ["Comoros", "Africa"], COG: ["Congo", "Africa"],
+        COD: ["DR Congo", "Africa"], CRI: ["Costa Rica", "North America"], CIV: ["Côte d'Ivoire", "Africa"],
+        HRV: ["Croatia", "Europe"], CUB: ["Cuba", "North America"], CYP: ["Cyprus", "Asia"],
+        CZE: ["Czechia", "Europe"], DNK: ["Denmark", "Europe"], DJI: ["Djibouti", "Africa"],
+        DMA: ["Dominica", "North America"], DOM: ["Dominican Republic", "North America"], ECU: ["Ecuador", "South America"],
+        EGY: ["Egypt", "Africa"], SLV: ["El Salvador", "North America"], GNQ: ["Equatorial Guinea", "Africa"],
+        ERI: ["Eritrea", "Africa"], EST: ["Estonia", "Europe"], SWZ: ["Eswatini", "Africa"],
+        ETH: ["Ethiopia", "Africa"], FJI: ["Fiji", "Oceania"], FIN: ["Finland", "Europe"],
+        FRA: ["France", "Europe"], GAB: ["Gabon", "Africa"], GMB: ["Gambia", "Africa"],
+        GEO: ["Georgia", "Asia"], DEU: ["Germany", "Europe"], GHA: ["Ghana", "Africa"],
+        GRC: ["Greece", "Europe"], GRD: ["Grenada", "North America"], GTM: ["Guatemala", "North America"],
+        GIN: ["Guinea", "Africa"], GNB: ["Guinea-Bissau", "Africa"], GUY: ["Guyana", "South America"],
+        HTI: ["Haiti", "North America"], HND: ["Honduras", "North America"], HUN: ["Hungary", "Europe"],
+        ISL: ["Iceland", "Europe"], IND: ["India", "Asia"], IDN: ["Indonesia", "Asia"],
+        IRN: ["Iran", "Asia"], IRQ: ["Iraq", "Asia"], IRL: ["Ireland", "Europe"],
+        ISR: ["Israel", "Asia"], ITA: ["Italy", "Europe"], JAM: ["Jamaica", "North America"],
+        JPN: ["Japan", "Asia"], JOR: ["Jordan", "Asia"], KAZ: ["Kazakhstan", "Asia"],
+        KEN: ["Kenya", "Africa"], KIR: ["Kiribati", "Oceania"], KWT: ["Kuwait", "Asia"],
+        KGZ: ["Kyrgyzstan", "Asia"], LAO: ["Laos", "Asia"], LVA: ["Latvia", "Europe"],
+        LBN: ["Lebanon", "Asia"], LSO: ["Lesotho", "Africa"], LBR: ["Liberia", "Africa"],
+        LBY: ["Libya", "Africa"], LIE: ["Liechtenstein", "Europe"], LTU: ["Lithuania", "Europe"],
+        LUX: ["Luxembourg", "Europe"], MDG: ["Madagascar", "Africa"], MWI: ["Malawi", "Africa"],
+        MYS: ["Malaysia", "Asia"], MDV: ["Maldives", "Asia"], MLI: ["Mali", "Africa"],
+        MLT: ["Malta", "Europe"], MHL: ["Marshall Islands", "Oceania"], MRT: ["Mauritania", "Africa"],
+        MUS: ["Mauritius", "Africa"], MEX: ["Mexico", "North America"], FSM: ["Micronesia", "Oceania"],
+        MDA: ["Moldova", "Europe"], MCO: ["Monaco", "Europe"], MNG: ["Mongolia", "Asia"],
+        MNE: ["Montenegro", "Europe"], MAR: ["Morocco", "Africa"], MOZ: ["Mozambique", "Africa"],
+        MMR: ["Myanmar", "Asia"], NAM: ["Namibia", "Africa"], NRU: ["Nauru", "Oceania"],
+        NPL: ["Nepal", "Asia"], NLD: ["Netherlands", "Europe"], NZL: ["New Zealand", "Oceania"],
+        NIC: ["Nicaragua", "North America"], NER: ["Niger", "Africa"], NGA: ["Nigeria", "Africa"],
+        PRK: ["North Korea", "Asia"], MKD: ["North Macedonia", "Europe"], NOR: ["Norway", "Europe"],
+        OMN: ["Oman", "Asia"], PAK: ["Pakistan", "Asia"], PLW: ["Palau", "Oceania"],
+        PSE: ["Palestine", "Asia"], PAN: ["Panama", "North America"], PNG: ["Papua New Guinea", "Oceania"],
+        PRY: ["Paraguay", "South America"], PER: ["Peru", "South America"], PHL: ["Philippines", "Asia"],
+        POL: ["Poland", "Europe"], PRT: ["Portugal", "Europe"], QAT: ["Qatar", "Asia"],
+        ROU: ["Romania", "Europe"], RUS: ["Russia", "Europe"], RWA: ["Rwanda", "Africa"],
+        KNA: ["Saint Kitts and Nevis", "North America"], LCA: ["Saint Lucia", "North America"],
+        VCT: ["Saint Vincent and the Grenadines", "North America"], WSM: ["Samoa", "Oceania"],
+        SMR: ["San Marino", "Europe"], STP: ["Sao Tome and Principe", "Africa"], SAU: ["Saudi Arabia", "Asia"],
+        SEN: ["Senegal", "Africa"], SRB: ["Serbia", "Europe"], SYC: ["Seychelles", "Africa"],
+        SLE: ["Sierra Leone", "Africa"], SGP: ["Singapore", "Asia"], SVK: ["Slovakia", "Europe"],
+        SVN: ["Slovenia", "Europe"], SLB: ["Solomon Islands", "Oceania"], SOM: ["Somalia", "Africa"],
+        ZAF: ["South Africa", "Africa"], KOR: ["South Korea", "Asia"], SSD: ["South Sudan", "Africa"],
+        ESP: ["Spain", "Europe"], LKA: ["Sri Lanka", "Asia"], SDN: ["Sudan", "Africa"],
+        SUR: ["Suriname", "South America"], SWE: ["Sweden", "Europe"], CHE: ["Switzerland", "Europe"],
+        SYR: ["Syria", "Asia"], TJK: ["Tajikistan", "Asia"], TZA: ["Tanzania", "Africa"],
+        THA: ["Thailand", "Asia"], TLS: ["Timor-Leste", "Asia"], TGO: ["Togo", "Africa"],
+        TON: ["Tonga", "Oceania"], TTO: ["Trinidad and Tobago", "North America"], TUN: ["Tunisia", "Africa"],
+        TUR: ["Türkiye", "Asia"], TKM: ["Turkmenistan", "Asia"], TUV: ["Tuvalu", "Oceania"],
+        UGA: ["Uganda", "Africa"], UKR: ["Ukraine", "Europe"], ARE: ["United Arab Emirates", "Asia"],
+        GBR: ["United Kingdom", "Europe"], USA: ["United States", "North America"], URY: ["Uruguay", "South America"],
+        UZB: ["Uzbekistan", "Asia"], VUT: ["Vanuatu", "Oceania"], VAT: ["Vatican City", "Europe"],
+        VEN: ["Venezuela", "South America"], VNM: ["Vietnam", "Asia"], YEM: ["Yemen", "Asia"],
+        ZMB: ["Zambia", "Africa"], ZWE: ["Zimbabwe", "Africa"]
+      };
+
+      const CONTINENTS = ["All", "Asia", "Europe", "Africa", "North America", "South America", "Oceania"];
+
+      let allItems = [];
+      let filtered = [];
+      let activeContinent = "All";
+      let modalIdx = -1;
+      let toastTimer = null;
+
+      const root = document.documentElement;
+      const gridEl = document.getElementById("grid");
+      const searchInput = document.getElementById("searchInput");
+      const clearBtn = document.getElementById("clearBtn");
+      const randomBtn = document.getElementById("randomBtn");
+      const filterTabs = document.getElementById("filterTabs");
+      const counterEl = document.getElementById("counter");
+      const toastEl = document.getElementById("toast");
+      const themeBtn = document.getElementById("themeBtn");
+      const themeIcon = document.getElementById("themeIcon");
+      const gridNormalBtn = document.getElementById("gridNormalBtn");
+      const gridCompactBtn = document.getElementById("gridCompactBtn");
+
+      const modalEl = document.getElementById("modal");
+      const modalImg = document.getElementById("modalImg");
+      const modalTitle = document.getElementById("modalTitle");
+      const modalSub = document.getElementById("modalSub");
+      const modalClose = document.getElementById("modalClose");
+      const modalPrev = document.getElementById("modalPrev");
+      const modalNext = document.getElementById("modalNext");
+      const copyBtn = document.getElementById("copyBtn");
+      const downloadBtn = document.getElementById("downloadBtn");
+
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove("show"), 1800);
+      }
+
+      // Theme Toggle
+      function applyTheme(theme) {
+        root.setAttribute("data-theme", theme);
+        try { localStorage.setItem("atlas_theme", theme); } catch (_) {}
+        themeIcon.innerHTML = theme === "dark"
+          ? '<circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>'
+          : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+      }
+
+      try {
+        const saved = localStorage.getItem("atlas_theme");
+        if (saved === "light" || saved === "dark") applyTheme(saved);
+      } catch (_) {}
+
+      themeBtn.addEventListener("click", () => {
+        const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        applyTheme(next);
+      });
+
+      // Grid Density Toggle
+      gridNormalBtn.addEventListener("click", () => {
+        gridEl.classList.remove("compact");
+        gridNormalBtn.classList.add("active");
+        gridCompactBtn.classList.remove("active");
+      });
+
+      gridCompactBtn.addEventListener("click", () => {
+        gridEl.classList.add("compact");
+        gridCompactBtn.classList.add("active");
+        gridNormalBtn.classList.remove("active");
+      });
+
+      // Keyboard Shortcuts
+      document.addEventListener("keydown", (e) => {
+        const isTyping = document.activeElement === searchInput;
+
+        if (modalEl.classList.contains("open")) {
+          if (e.key === "Escape") closeModal();
+          else if (e.key === "ArrowLeft") stepModal(-1);
+          else if (e.key === "ArrowRight") stepModal(1);
+          return;
+        }
+
+        if (e.key === "/" && !isTyping) {
+          e.preventDefault();
+          searchInput.focus();
+        } else if (e.key.toLowerCase() === "r" && !isTyping && !e.ctrlKey && !e.metaKey && !e.altKey) {
+          openRandom();
+        }
+      });
+
+      function normalizeItem(entry) {
+        const iso3 = String(entry.iso3 || "").toUpperCase();
+        const meta = COUNTRY_META[iso3] || [iso3, "Other"];
+        const file = entry.file || `${iso3}.webp`;
+        return {
+          iso3,
+          name: entry.name || meta[0],
+          continent: entry.continent || meta[1],
+          file,
+          src: `assets/maps/${file}`,
+          width: entry.width || 1024,
+          height: entry.height || 576
+        };
+      }
+
+      async function loadManifest() {
+        try {
+          const res = await fetch("data/countries3d_manifest.json", { cache: "no-cache" });
+          if (!res.ok) throw new Error("fetch failed");
+          const data = await res.json();
+          const list = Array.isArray(data.countries) ? data.countries : [];
+          if (!list.length) throw new Error("empty");
+          allItems = list.map(normalizeItem);
+        } catch (_) {
+          allItems = Object.keys(COUNTRY_META).map((iso3) => normalizeItem({ iso3 }));
+        }
+        allItems.sort((a, b) => a.name.localeCompare(b.name));
+        buildTabs();
+        applyFilters();
+      }
+
+      function buildTabs() {
+        filterTabs.innerHTML = "";
+        CONTINENTS.forEach((cont) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "tab" + (cont === activeContinent ? " active" : "");
+          btn.textContent = cont;
+          btn.addEventListener("click", () => {
+            activeContinent = cont;
+            filterTabs.querySelectorAll(".tab").forEach((t) => t.classList.remove("active"));
+            btn.classList.add("active");
+            applyFilters();
+          });
+          filterTabs.appendChild(btn);
+        });
+      }
+
+      function applyFilters() {
+        const q = searchInput.value.trim().toLowerCase();
+        clearBtn.classList.toggle("visible", q.length > 0);
+        filtered = allItems.filter((item) => {
+          const matchCont = activeContinent === "All" || item.continent === activeContinent;
+          const matchQuery = !q || item.name.toLowerCase().includes(q) || item.iso3.toLowerCase().includes(q);
+          return matchCont && matchQuery;
+        });
+        counterEl.innerHTML = `<strong>${filtered.length}</strong> / ${allItems.length}`;
+        renderGrid();
+      }
+
+      function renderGrid() {
+        gridEl.innerHTML = "";
+        if (!filtered.length) {
+          const empty = document.createElement("div");
+          empty.className = "empty";
+          empty.textContent = "No matching country found.";
+          gridEl.appendChild(empty);
+          return;
+        }
+
+        const frag = document.createDocumentFragment();
+        filtered.forEach((item, idx) => {
+          const card = document.createElement("article");
+          card.className = "card";
+          card.tabIndex = 0;
+          card.setAttribute("role", "button");
+          card.setAttribute("aria-label", `${item.name} (${item.iso3})`);
+
+          const thumb = document.createElement("div");
+          thumb.className = "thumb";
+
+          const img = document.createElement("img");
+          img.src = item.src;
+          img.alt = `${item.name} 3D diorama map`;
+          img.loading = "lazy";
+          img.decoding = "async";
+          thumb.appendChild(img);
+
+          const meta = document.createElement("div");
+          meta.className = "card-meta";
+
+          const name = document.createElement("span");
+          name.className = "card-name";
+          name.textContent = item.name;
+
+          const iso = document.createElement("span");
+          iso.className = "card-iso";
+          iso.textContent = item.iso3;
+
+          meta.append(name, iso);
+          card.append(thumb, meta);
+
+          card.addEventListener("click", () => openModal(idx));
+          card.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              openModal(idx);
+            }
+          });
+          frag.appendChild(card);
+        });
+        gridEl.appendChild(frag);
+      }
+
+      function openModal(idx) {
+        if (idx < 0 || idx >= filtered.length) return;
+        modalIdx = idx;
+        const item = filtered[idx];
+        modalImg.src = item.src;
+        modalImg.alt = `${item.name} 3D diorama map`;
+        modalTitle.textContent = item.name;
+        modalSub.textContent = `${item.iso3} · ${item.continent} · ${item.width}×${item.height} WebP`;
+        downloadBtn.href = item.src;
+        downloadBtn.download = item.file;
+        modalEl.classList.add("open");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeModal() {
+        modalEl.classList.remove("open");
+        document.body.style.overflow = "";
+        modalIdx = -1;
+      }
+
+      function stepModal(delta) {
+        if (!filtered.length) return;
+        openModal((modalIdx + delta + filtered.length) % filtered.length);
+      }
+
+      function openRandom() {
+        if (!filtered.length) return;
+        openModal(Math.floor(Math.random() * filtered.length));
+      }
+
+      copyBtn.addEventListener("click", async () => {
+        if (modalIdx < 0) return;
+        const item = filtered[modalIdx];
+        const url = window.location.protocol.startsWith("http")
+          ? new URL(item.src, window.location.href).href
+          : item.src;
+        try {
+          await navigator.clipboard.writeText(url);
+          showToast(`Copied: ${item.file}`);
+        } catch (_) {
+          showToast(url);
+        }
+      });
+
+      searchInput.addEventListener("input", applyFilters);
+      clearBtn.addEventListener("click", () => {
+        searchInput.value = "";
+        searchInput.focus();
+        applyFilters();
+      });
+      randomBtn.addEventListener("click", openRandom);
+
+      modalClose.addEventListener("click", closeModal);
+      modalPrev.addEventListener("click", () => stepModal(-1));
+      modalNext.addEventListener("click", () => stepModal(1));
+      modalEl.addEventListener("click", (e) => {
+        if (e.target === modalEl) closeModal();
+      });
+
+      loadManifest();
+    })();
+  </script>
+</body>
+</html>
